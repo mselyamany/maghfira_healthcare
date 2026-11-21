@@ -1,0 +1,87 @@
+{
+ "app": "maghfira_healthcare",
+ "charts": [],
+ "content": "[{\"id\":\"mh_header\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Maghfira Healthcare</span>\",\"col\":12}},{\"id\":\"mh_booking\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Reception Booking\",\"col\":4}},{\"id\":\"mh_invoice\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Sales Invoice\",\"col\":4}},{\"id\":\"mh_service_prices\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"أسعار الخدمات\",\"col\":4}},{\"id\":\"mh_cash_report\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"كشف حركة الخزينة\",\"col\":4}},{\"id\":\"mh_patient_statement\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"كشف حساب المريض\",\"col\":4}},{\"id\":\"mh_patient_debt\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"مديونية المرضى\",\"col\":4}},{\"id\":\"mh_doctor_statement\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"كشف حساب الطبيب\",\"col\":4}},{\"id\":\"mh_center_revenue\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"إيراد المركز\",\"col\":4}},{\"id\":\"mh_booking_returns\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"المرتجع\",\"col\":4}}]",
+ "creation": "2026-08-26 00:00:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "healthcare",
+ "idx": 0,
+ "indicator_color": "blue",
+ "is_hidden": 0,
+ "label": "الاستقبال",
+ "links": [],
+ "modified": "2026-08-28 04:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Maghfira Healthcare",
+ "name": "Maghfira Healthcare",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 30.0,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Reception Booking",
+   "link_to": "Reception Booking",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Sales Invoice",
+   "link_to": "Sales Invoice",
+   "type": "DocType"
+  },
+  {
+   "color": "Blue",
+   "label": "أسعار الخدمات",
+   "link_to": "Service Prices",
+   "type": "Report"
+  },
+  {
+   "color": "Orange",
+   "label": "كشف حركة الخزينة",
+   "link_to": "Cash Movement Statement",
+   "type": "Report"
+  },
+  {
+   "color": "Purple",
+   "label": "كشف حساب المريض",
+   "link_to": "Patient Account Statement",
+   "type": "Report"
+  },
+  {
+   "color": "Red",
+   "label": "مديونية المرضى",
+   "link_to": "Patient Debt",
+   "type": "Report"
+  },
+  {
+   "color": "Cyan",
+   "label": "كشف حساب الطبيب",
+   "link_to": "Doctor Revenue Statement",
+   "type": "Report"
+  },
+  {
+   "color": "Green",
+   "label": "إيراد المركز",
+   "link_to": "Center Revenue",
+   "type": "Report"
+  },
+  {
+   "color": "Red",
+   "label": "المرتجع",
+   "link_to": "Booking Returns",
+   "type": "Report"
+  }
+ ],
+ "title": "الاستقبال"
+}

@@ -1,0 +1,2 @@
+include requirements.txt
+recursive-include maghfira_healthcare *.css *.csv *.html *.ico *.js *.json *.md *.png *.py *.svg *.txt

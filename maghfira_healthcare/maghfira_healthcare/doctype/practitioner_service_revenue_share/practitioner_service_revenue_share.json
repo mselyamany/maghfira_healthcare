@@ -1,0 +1,80 @@
+{
+ "actions": [],
+ "creation": "2026-08-29 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "appointment_type",
+  "service_price",
+  "doctor_percentage",
+  "doctor_amount",
+  "center_percentage",
+  "center_amount"
+ ],
+ "fields": [
+  {
+   "columns": 3,
+   "fieldname": "appointment_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "الخدمة",
+   "options": "Appointment Type",
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "default": "0",
+   "fieldname": "service_price",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "سعر الخدمة",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "default": "0",
+   "fieldname": "doctor_percentage",
+   "fieldtype": "Percent",
+   "in_list_view": 1,
+   "label": "نسبة الطبيب"
+  },
+  {
+   "columns": 1,
+   "default": "0",
+   "fieldname": "doctor_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "قيمة الطبيب"
+  },
+  {
+   "columns": 1,
+   "default": "100",
+   "fieldname": "center_percentage",
+   "fieldtype": "Percent",
+   "in_list_view": 1,
+   "label": "نسبة المركز",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "default": "0",
+   "fieldname": "center_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "قيمة المركز",
+   "read_only": 1
+  }
+ ],
+ "istable": 1,
+ "links": [],
+ "modified": "2026-08-29 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Maghfira Healthcare",
+ "name": "Practitioner Service Revenue Share",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
